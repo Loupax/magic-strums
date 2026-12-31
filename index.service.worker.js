@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798731359|2529169';
+const CACHE_VERSION = '1798734059|2552538';
 /** @type {string} */
 const CACHE_PREFIX = 'Magic Strums-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
