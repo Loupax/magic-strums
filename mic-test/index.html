@@ -100,7 +100,13 @@ body {
 }
 		</style>
 
-	</head>
+	<script>
+// Godot reads the microphone as two channels but a phone mic has one: force two.
+(() => { const Node = window.AudioWorkletNode; if (!Node) return;
+  window.AudioWorkletNode = class extends Node { constructor(ctx, name, opts) {
+    super(ctx, name, name === 'godot-processor' ? { ...opts, channelCount: 2, channelCountMode: 'explicit' } : opts); } }; })();
+</script>
+</head>
 	<body>
 		<canvas id="canvas">
 			Your browser does not support the canvas tag.
